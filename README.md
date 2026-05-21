@@ -41,6 +41,11 @@ There are several steps to evolve.
       - browsers: chromium, firefox
       - terminals: foot, alacritty, kitty, ghostty, gnome-, kconsole
       - IDE: vscode, zed
+      - terminal apps may be a bit more complex as we need design new escape sequence (text-editing) for communation between TUI and terminal
+        - but some heuritic can be add like arrow key, for shell mode, and heuristic for raw mode, app specific
+        - may reuse some protocol from xterm/kitty?
+          - control chars? delete, backspace, c1, register text area, goto and delete n count.
+        - how to define text area? e.g. line numbers regions are not text area, nvim normal mode is not text area
 
    Social media promotion should happen when this stage is implemented (record some videos perhaps?). This can arouse more use cases and polish protocl.
 
