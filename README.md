@@ -76,7 +76,10 @@ Ideas attractive but not sure should be in this project.
 - Global interaction outside text input? e.g. lasso a text/image translate?
   - adhoc ui element on ink layer, being interactive, local AI integration
     - e.g. an arrow toward file, create a pipeline from drawing, animation on arrow to show progress.
-  - may take inspiration from said googlebook, but go further
+    - inspiration from android AppFunctions: but more bound to UI element,
+    - may be aria like labels
+    - also inspiration from googlebook cursor context, different ui toolkit
+  - may take inspiration from said googlebook
 
 - multi-modal: evolve into `wayime` which support all of ink/keyboard/voice/gesture.
 
