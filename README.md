@@ -27,6 +27,10 @@ There are several steps to evolve.
 
    When protocol is mature, this can also become legacy support for unsupported-compositors compositors.
 
+   - Workaround:
+     
+     use at-spi to get shape of current focused input
+
 2. [ ] Draft Protocol stage:
 
    Draft two new protocol, namely text-input-ink (like ScribbleDelegate on iPad), and input-method-ink. This should be easy on protocol side as compositor simply contract the implementation out to IME programs.
